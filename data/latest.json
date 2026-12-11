@@ -1,20 +1,20 @@
 {
   "metadata": {
     "source": "Comp Pulse",
-    "last_updated": "2026-12-10",
-    "as_of_date": "2026-12-10",
-    "generated_at": "2026-12-10T09:30:02.410Z",
+    "last_updated": "2026-12-11",
+    "as_of_date": "2026-12-11",
+    "generated_at": "2026-12-11T09:30:03.959Z",
     "baseline_date": "2026-05-20",
     "version": "2.0",
     "next_update": "daily at 03:00 America/Chicago",
     "note": "Calendar-day comparisons require complete observations. Unknown observations are gaps. Changing role and geography mix can move this index; it does not measure a specialist pay premium."
   },
   "headline": {
-    "index": 106.5,
-    "delta_7d": 0.008,
-    "delta_30d": 0.0018,
-    "delta_90d": -0.0282,
-    "history_days": 202,
+    "index": 107.17,
+    "delta_7d": 0.0123,
+    "delta_30d": 0.0092,
+    "delta_90d": -0.0215,
+    "history_days": 203,
     "label": "Disclosed salary-band maximum index (100 = 2026-05-20); all roles, not a specialist pay premium."
   },
   "timeseries": [
@@ -825,26 +825,30 @@
     {
       "date": "2026-12-10",
       "index": 106.5
+    },
+    {
+      "date": "2026-12-11",
+      "index": 107.17
     }
   ],
   "disclosure_history": [
     {
       "period": "latest observation",
-      "n_with_comp": 837,
-      "n_open": 5832,
-      "rate": 0.1435
+      "n_with_comp": 848,
+      "n_open": 5809,
+      "rate": 0.146
     },
     {
       "period": "7-day average",
-      "n_with_comp": 826,
-      "n_open": 5818,
-      "rate": 0.1419
+      "n_with_comp": 830,
+      "n_open": 5822,
+      "rate": 0.1426
     },
     {
       "period": "30-day average",
-      "n_with_comp": 862,
-      "n_open": 5770,
-      "rate": 0.1495
+      "n_with_comp": 861,
+      "n_open": 5774,
+      "rate": 0.1492
     }
   ]
 }
