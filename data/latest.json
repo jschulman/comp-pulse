@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Comp Pulse",
-    "last_updated": "2026-12-24",
-    "as_of_date": "2026-12-24",
-    "generated_at": "2026-12-24T09:30:02.147Z",
+    "last_updated": "2026-12-25",
+    "as_of_date": "2026-12-25",
+    "generated_at": "2026-12-25T09:30:04.238Z",
     "baseline_date": "2026-05-20",
     "version": "2.0",
     "next_update": "daily at 03:00 America/Chicago",
@@ -12,9 +12,9 @@
   "headline": {
     "index": 102.5,
     "delta_7d": -0.0164,
-    "delta_30d": -0.029,
-    "delta_90d": -0.0576,
-    "history_days": 216,
+    "delta_30d": -0.0276,
+    "delta_90d": -0.0569,
+    "history_days": 217,
     "label": "Disclosed salary-band maximum index (100 = 2026-05-20); all roles, not a specialist pay premium."
   },
   "timeseries": [
@@ -881,25 +881,29 @@
     {
       "date": "2026-12-24",
       "index": 102.5
+    },
+    {
+      "date": "2026-12-25",
+      "index": 102.5
     }
   ],
   "disclosure_history": [
     {
       "period": "latest observation",
-      "n_with_comp": 848,
+      "n_with_comp": 854,
       "n_open": 5730,
-      "rate": 0.148
+      "rate": 0.149
     },
     {
       "period": "7-day average",
-      "n_with_comp": 856,
-      "n_open": 5767,
-      "rate": 0.1484
+      "n_with_comp": 857,
+      "n_open": 5757,
+      "rate": 0.1488
     },
     {
       "period": "30-day average",
       "n_with_comp": 849,
-      "n_open": 5805,
+      "n_open": 5804,
       "rate": 0.1463
     }
   ]
